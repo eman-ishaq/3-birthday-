@@ -1,0 +1,8 @@
+ASHAN BIRTHDAY WEBSITE COLLECTION
+
+Three different mobile-first designs:
+1. lavender-dream — lavender moon theme
+2. sunshine-party — warm yellow sunshine theme
+3. ocean-blue — fresh blue ocean theme
+
+Each has animated effects, tap-to-reveal wishes, three surprises, random wish generator, wish-release interaction, and photo/video preview areas. Publish each folder separately with GitHub Pages. Read the README in each folder.
